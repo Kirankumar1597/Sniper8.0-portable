@@ -1,5 +1,5 @@
-CC := gcc-9
-CXX := g++-9
+CC := gcc
+CXX := g++
 HOOKS_DIR=../tools/hooks/
 
 all : splash2-build

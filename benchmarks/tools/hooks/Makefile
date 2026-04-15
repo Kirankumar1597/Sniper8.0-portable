@@ -1,5 +1,5 @@
-CC := gcc-9
-CXX := g++-9
+CC := gcc
+CXX := g++
 all: libhooks_base.a libhooks_base_noroi.a buildscripts
 
 include buildconf.makefile

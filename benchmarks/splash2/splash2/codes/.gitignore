@@ -1,0 +1,24 @@
+# M4-generated .c files (built from .C sources at compile time)
+apps/radiosity/display.c
+apps/radiosity/elemman.c
+apps/radiosity/modelman.c
+apps/radiosity/patchman.c
+apps/radiosity/rad_main.c
+apps/radiosity/rad_tools.c
+apps/radiosity/room_model.c
+apps/radiosity/smallobj.c
+apps/radiosity/taskman.c
+apps/radiosity/visible.c
+
+# Compiled benchmark binaries
+**/RADIX
+**/FFT
+**/BARNES
+**/RADIOSITY
+**/RAYTRACE
+**/VOLREND
+**/CHOLESKY
+**/OCEAN*
+**/LU*
+**/FMM
+**/WATER*

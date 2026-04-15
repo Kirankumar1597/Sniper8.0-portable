@@ -1,6 +1,6 @@
-# Set the compiler to use gcc-9 and g++-9
-CC := gcc-9
-CXX := g++-9
+# Set the compiler to use gcc and g++
+CC := gcc
+CXX := g++
 
 include tools/scripts/env.makefile
 ifeq ($(BENCHMARKS_ROOT),)

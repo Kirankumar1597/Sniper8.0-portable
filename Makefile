@@ -1,6 +1,6 @@
-# Set the compiler to use gcc-9 and g++-9
-CC := gcc-9
-CXX := g++-9
+# Set the compiler to use gcc and g++
+CC := gcc
+CXX := g++
 
 SIM_ROOT ?= $(shell readlink -f "$(CURDIR)")
 

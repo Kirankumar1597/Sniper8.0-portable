@@ -1,5 +1,5 @@
-CC := gcc-9
-CXX := g++-9
+CC := gcc
+CXX := g++
 SPLASH_ROOT = $(CURDIR)
 
 include ${SPLASH_ROOT}/../../../tools/hooks/buildconf.makefile
